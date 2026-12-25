@@ -7,18 +7,22 @@ profile:
   image: prof_pic.jpg
   image_circular: false
   more_info: >
-    <p>Me with my IOAA Bronze Medal</p> <p>4th October 2026</p> <p>Hanoi, Vietnam</p>
+    <p>IOAA Bronze Medal</p>
+    <p>Hanoi, Vietnam</p>
 selected_papers: false
 social: true
 latest_posts:
-  enabled: true
-  scrollable: true
-  limit: 3
+  enabled: false
+  scrollable: false
+  limit: 0
 announcements:
-  enabled: true
-  scrollable: true
-  limit: 5
+  enabled: false
+  scrollable: false
+  limit: 0
 
 subtitle: physics and astronomy enthusiast
 ---
-from wanting to know how the universe works to be deeply involved in complex mathematics, my life is surrounded by numbers and equations all around me. 
+
+I'm Arash Zuhayr, a physics and astronomy enthusiast fascinated by how the universe works. I enjoy working through difficult problems, especially the mathematics behind physical ideas.
+
+I earned a **Bronze Medal at the International Olympiad on Astronomy and Astrophysics (IOAA)** in Hanoi, Vietnam, and I am an active member of the speedcubing community through the World Cube Association.
