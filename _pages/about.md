@@ -19,6 +19,6 @@ latest_posts:
   enabled: true
   scrollable: true
   limit: 3
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: physics and astronomy enthusiast
 ---
 i dont know what i am doing lowk....
