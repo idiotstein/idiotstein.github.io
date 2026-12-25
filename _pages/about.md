@@ -7,7 +7,7 @@ profile:
   image: prof_pic.jpg
   image_circular: false
   more_info: >
-    <p>555 your office number</p> <p>123 your address street</p> <p>Your City,
+    <p>Me with my IOAA Bronze Medal</p> <p>4th October 2026</p> <p>Hanoi, Vietnam,
     State 12345</p>
 selected_papers: true
 social: true
