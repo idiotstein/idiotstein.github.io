@@ -16,9 +16,9 @@ latest_posts:
   scrollable: true
   limit: 3
 announcements:
-  enabled: false
+  enabled: true
   scrollable: false
-  limit: 0
+  limit: 1
 subtitle: physics and astronomy bhallage
 ---
 I'm Arash Zuhayr, a physics and astronomy enthusiast fascinated by how the universe works. I enjoy working through difficult problems, especially the mathematics behind physical ideas.
