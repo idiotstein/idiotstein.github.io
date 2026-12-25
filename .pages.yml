@@ -1,0 +1,42 @@
+media:
+  input: assets/img
+  output: /assets/img
+
+settings:
+  content:
+    merge: true
+
+content:
+  - name: home
+    label: Home page
+    type: file
+    path: _pages/about.md
+    fields:
+      - name: subtitle
+        label: Line under your name
+        type: string
+      - name: body
+        label: About me
+        type: rich-text
+
+  - name: posts
+    label: Blog posts
+    type: collection
+    path: _posts
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: layout
+        type: string
+        default: post
+        hidden: true
+      - name: body
+        label: Write here
+        type: rich-text
+
+  - name: contact
+    label: Contact details
+    type: file
+    path: _data/socials.yml
