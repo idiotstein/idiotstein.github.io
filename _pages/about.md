@@ -1,26 +1,26 @@
 ---
 layout: about
-title: about
+title: Home
 permalink: /
 profile:
   align: right
   image: prof_pic.jpg
   image_circular: false
   more_info: >
-    <p>IOAA Bronze Medal</p>
-    <p>Hanoi, Vietnam</p>
+    <p>A picture.</p>
+    <p>:3 </p>
 selected_papers: false
 social: true
 latest_posts:
-  enabled: false
-  scrollable: false
-  limit: 0
+  enabled: true
+  scrollable: true
+  limit: 3
 announcements:
   enabled: false
   scrollable: false
   limit: 0
 
-subtitle: physics and astronomy enthusiast
+subtitle: physics and astronomy bhallage
 ---
 
 I'm Arash Zuhayr, a physics and astronomy enthusiast fascinated by how the universe works. I enjoy working through difficult problems, especially the mathematics behind physical ideas.
