@@ -3,8 +3,7 @@ layout: page
 permalink: /repositories/
 title: repositories
 description: My GitHub profile and repository.
-nav: true
-nav_order: 4
+nav: false
 ---
 
 {% if site.data.repositories.github_users %}
