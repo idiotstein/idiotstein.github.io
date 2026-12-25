@@ -13,21 +13,28 @@ cv:
 
   sections:
     Accolades:
-      - title: Bronze Medal - International Olympiad on Astronomy and Astrophysics
+      - title: Bronze Medal - International Olympiad on Astronomy and Astrophysics (IOAA)
         authors:
           - IOAA
         date: 2026-10-04
         awarder: IOAA
         location: Hanoi, Vietnam
-        summary: Awarded for achievement in astronomy and astrophysics.
+        summary: Bronze medalist at the 2026 International Olympiad on Astronomy and Astrophysics.
 
-      - title: National Camper - Bangladesh Physics Olympiad
+      - title: Champion of Champions - Bangladesh Olympiad on Astronomy and Astrophysics (BDOAA), Junior Category
+        authors:
+          - BDOAA
+        date: 2026
+        awarder: BDOAA
+        summary: Champion of Champions (CoC) in the Junior Category at BDOAA 2026.
+
+      - title: National Camper - Bangladesh Physics Olympiad (BdPhO)
         authors:
           - BdPhO
         date: 2026
         awarder: BdPhO
         location: Bangladesh
-        summary: Selected as a national camper in 2024-2026, among the top competitive physics students in Bangladesh.
+        summary: Selected as a national camper for the Bangladesh Physics Olympiad.
 
     Interests:
       - name: Physics
