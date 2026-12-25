@@ -1,0 +1,25 @@
+---
+layout: course
+title: MLIS Science Club BdPhO Course
+description: A short course to prepare students for the 17th BdPhO 2027.
+instructor: Arash Zuhayr
+year: 2026
+term: Winter
+course_id: MLISSCxBDPHO
+schedule:
+  - week: 1
+    date: Nov 28
+    topic: Dimensional Analysis
+    description: 
+    materials:
+      - name: Class 1
+        url: /assets/pdf/sc_class_1.pdf
+
+  - week: 1
+    date: Nov 30
+    topic: Vector
+    description: 
+    materials:
+      - name: Class 2
+        url: /assets/pdf/sc_class_2.pdf
+---
