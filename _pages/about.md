@@ -7,8 +7,8 @@ profile:
   image: m74.jpg
   image_circular: false
   more_info: >
-    <p>Messier 74</p>
-    <p>A picture of the beautiful spiral galaxy in the constellation of Pisces</p>
+    <p>Messier 74</p> <p>A picture of the beautiful spiral galaxy in the
+    constellation of Pisces</p>
 selected_papers: false
 social: true
 latest_posts:
@@ -19,10 +19,8 @@ announcements:
   enabled: false
   scrollable: false
   limit: 0
-
 subtitle: physics and astronomy bhallage
 ---
-
 I'm Arash Zuhayr, a physics and astronomy enthusiast fascinated by how the universe works. I enjoy working through difficult problems, especially the mathematics behind physical ideas.
 
-I earned a **Bronze Medal at the International Olympiad on Astronomy and Astrophysics (IOAA)** in Hanoi, Vietnam, and I am an active member of the speedcubing community through the World Cube Association.
+I absolutely HATE coding and computer science.
