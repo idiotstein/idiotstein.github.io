@@ -21,4 +21,4 @@ latest_posts:
   limit: 3
 subtitle: physics and astronomy enthusiast
 ---
-i dont know what i am doing lowk....
+from wanting to know how the universe works to be deeply involved in complex mathematics, my life is surrounded by numbers and equations all around me. 
