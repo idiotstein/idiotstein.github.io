@@ -12,7 +12,7 @@ cv:
       username: dumbarassh
 
   sections:
-    Awards:
+    Accolades:
       - title: Bronze Medal - International Olympiad on Astronomy and Astrophysics
         authors:
           - IOAA
@@ -20,6 +20,14 @@ cv:
         awarder: IOAA
         location: Hanoi, Vietnam
         summary: Awarded for achievement in astronomy and astrophysics.
+
+     - title: National Camper - Bangladesh Physics Olympiad 
+      authors:
+          - BdPhO
+        date: 2024-2026
+        awarder: BdPhO
+        location: Bangladesh
+        summary: Selected as the top few competitive physics students of Bangladesh.
 
     Interests:
       - name: Physics
