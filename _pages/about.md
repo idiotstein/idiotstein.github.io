@@ -27,3 +27,15 @@ I absolutely HATE coding and computer science.
 
 
 I earned a **Bronze Medal** at the 19th International Olympiad on Astronomy and Astrophysics (IOAA) 2026 in Hanoi, Vietnam, and I am an active member of the speedcubing community through the World Cube Association.
+
+<style>
+  body {
+    background-image:
+      linear-gradient(rgba(10, 12, 20, 0.65), rgba(10, 12, 20, 0.65)),
+      url("{{ '/assets/img/turkey_sky.jpg' | relative_url }}");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+  }
+</style>
