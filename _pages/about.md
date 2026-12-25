@@ -32,7 +32,7 @@ I earned a **Bronze Medal** at the 19th International Olympiad on Astronomy and 
   body {
     background-image:
       linear-gradient(rgba(10, 12, 20, 0.65), rgba(10, 12, 20, 0.65)),
-      url("{{ '/assets/img/turkey_sky.jpg' | relative_url }}");
+      url("{{ '/assets/img/homepage.jpg' | relative_url }}");
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
