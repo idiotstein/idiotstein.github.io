@@ -4,11 +4,11 @@ title: Home
 permalink: /
 profile:
   align: right
-  image: prof_pic.jpg
+  image: m74.jpg
   image_circular: false
   more_info: >
-    <p>A picture.</p>
-    <p>:3 </p>
+    <p>Messier 74</p>
+    <p>A picture of the beautiful spiral galaxy in the constellation of Pisces</p>
 selected_papers: false
 social: true
 latest_posts:
