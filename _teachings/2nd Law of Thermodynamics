@@ -1,0 +1,17 @@
+---
+layout: course
+title: Second Law of Thermodynamics
+description: First Law only tells us energy is conserved, but not the direction in which processes take place. It required another law, namely the Second Law to define the energy flow process, and a topic in physics that directly connects with philosophy of what processes are going to take place!
+instructor: Arash Zuhayr
+year: 2026
+
+
+schedule:
+  - week: 1
+    date: November 1
+    topic: Basic topics
+    description: What we will covered.
+    materials:
+      - name: Notes
+        url: /assets/pdf/2ltd.pdf
+---
