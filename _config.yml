@@ -218,7 +218,6 @@ kramdown:
 # Includes & excludes
 include: ["_pages"]
 exclude:
-  - _posts/
   - _projects/
   - _news/
   - _bibliography/
