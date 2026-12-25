@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://idiotstein.github.io//sitemap.xml
