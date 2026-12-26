@@ -52,7 +52,7 @@ ninja.data = [{
           },
         },{id: "nav-photo-dump",
           title: "Photo dump",
-          description: "A little collection of moments, places, and things I want to remember.",
+          description: "A few favorite moments, with more tucked into albums.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/photos/";
@@ -68,7 +68,21 @@ ninja.data = [{
             window.location.href = "/blog/2026/first-blog-3/";
           
         },
-      },{id: "teachings-second-law-of-thermodynamics",
+      },{id: "news-a-simple-inline-announcement",
+          title: 'A simple inline announcement.',
+          description: "",
+          section: "News",},{id: "news-a-long-announcement-with-details",
+          title: 'A long announcement with details',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/announcement_2/";
+            },},{id: "news-a-simple-inline-announcement-with-markdown-emoji-sparkles-smile",
+          title: 'A simple inline announcement with Markdown emoji! <img class="emoji" title=":sparkles:" alt=":sparkles:" src="https://github.githubassets.com/images/icons/emoji/unicode/2728.png" height="20" width="20"> <img class="emoji" title=":smile:" alt=":smile:" src="https://github.githubassets.com/images/icons/emoji/unicode/1f604.png" height="20" width="20">',
+          description: "",
+          section: "News",},{id: "news-uploaded-the-class-lecture-notes-for-the-mlis-science-club-course-for-bdpho-2027",
+          title: 'Uploaded the class lecture notes for the MLIS Science Club course for BdPhO...',
+          description: "",
+          section: "News",},{id: "teachings-second-law-of-thermodynamics",
           title: 'Second Law of Thermodynamics',
           description: "First Law only tells us energy is conserved, but not the direction in which processes take place. It required another law, namely the Second Law to define the energy flow process, and a topic in physics that directly connects with philosophy of what processes are going to take place!",
           section: "Teachings",handler: () => {
