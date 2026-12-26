@@ -14,6 +14,12 @@ albums:
       - image: /assets/jpg/albums/ioaa-2026/hanoi.jpg
         alt: Arash at the 2026 International Olympiad on Astronomy and Astrophysics in Hanoi
         caption: Hanoi, Vietnam
+      - image: assets/jpg/albums/ioaa-2026/SAM_0138.JPG
+        alt: 2026 International Olympiad on Astronomy and Astrophysics in Hanoi
+        caption: Welcome to XIX
+  
+
+  
 
   - id: sky-and-travel
     title: Sky & travel
