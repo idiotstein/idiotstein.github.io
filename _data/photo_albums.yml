@@ -1,0 +1,24 @@
+featured:
+  - image: /assets/jpg/albums/ioaa-2026/hanoi.jpg
+    alt: Arash at the 2026 International Olympiad on Astronomy and Astrophysics in Hanoi
+    caption: Hanoi, Vietnam · IOAA 2026
+  - image: /assets/jpg/albums/sky-and-travel/turkey-sky.jpg
+    alt: A view of the sky in Turkey
+    caption: Sky over Turkey
+
+albums:
+  - id: ioaa-2026
+    title: IOAA 2026 · Hanoi
+    description: A few memories from the International Olympiad on Astronomy and Astrophysics.
+    photos:
+      - image: /assets/jpg/albums/ioaa-2026/hanoi.jpg
+        alt: Arash at the 2026 International Olympiad on Astronomy and Astrophysics in Hanoi
+        caption: Hanoi, Vietnam
+
+  - id: sky-and-travel
+    title: Sky & travel
+    description: Skies and places worth remembering.
+    photos:
+      - image: /assets/jpg/albums/sky-and-travel/turkey-sky.jpg
+        alt: A view of the sky in Turkey
+        caption: Sky over Turkey

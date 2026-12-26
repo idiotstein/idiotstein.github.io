@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Uploades post class lecture notes of MLIS Science Club course for BdPhO 2027.
+Uploaded the class lecture notes for the MLIS Science Club course for BdPhO 2027.
