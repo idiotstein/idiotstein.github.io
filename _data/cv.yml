@@ -1,6 +1,6 @@
 cv:
   name: Arash Zuhayr
-  label: Physics and astronomy enthusiast
+  label: Student
   email: azucubing@gmail.com
   image: ""
   summary: Physics and astronomy enthusiast interested in mathematical problem solving, Olympiad astronomy, and the speedcubing community.
@@ -12,7 +12,7 @@ cv:
       username: dumbarassh
 
   sections:
-    Awards:
+    Awards and Honours:
       - title: Bronze Medal - XIX International Olympiad on Astronomy and Astrophysics 2026
         authors:
           - IOAA
@@ -31,10 +31,19 @@ cv:
       - title: National Camper - Bangladesh Physics Olympiad (BdPhO)
         authors:
           - BdPhO
-        date: 2026
+        date: 2026, 2025, 2024
         awarder: BdPhO
         location: Bangladesh
         summary: Selected as a national camper for the Bangladesh Physics Olympiad.
+
+
+       - title: Former Provisional National Record Holder
+        authors:
+          - WCA
+        date: 2025
+        awarder: WCA
+        location: Bangladesh
+        summary: Held the record for the fastest 7x7 solve and overall average in Bangladesh's competitive speedcubing history, before being broken in the final round of the same competition.
 
     Interests:
       - name: Physics
