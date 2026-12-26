@@ -33,7 +33,9 @@ body:has(.cv) {
   margin: 0;
   overflow: clip;
   border-radius: 14px;
-  background: rgba(255, 255, 255, 0.82);
+  border: 1px solid var(--global-divider-color);
+  background: var(--global-card-bg-color);
+  color: var(--global-text-color);
   box-shadow: 0 8px 26px rgba(0, 0, 0, 0.16);
 }
 
@@ -82,9 +84,10 @@ body:has(.cv) {
 
 .blog-post-card {
   padding: 1.25rem 1.5rem;
-  border: 1px solid rgba(127, 127, 127, 0.25);
+  border: 1px solid var(--global-divider-color);
   border-radius: 14px;
-  background: rgba(255, 255, 255, 0.82);
+  background: var(--global-card-bg-color);
+  color: var(--global-text-color);
   box-shadow: 0 6px 22px rgba(0, 0, 0, 0.1);
 }
 
