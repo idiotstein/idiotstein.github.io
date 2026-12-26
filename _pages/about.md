@@ -18,7 +18,7 @@ latest_posts:
 announcements:
   enabled: true
   scrollable: false
-  limit: 1
+  limit: 3
 subtitle: physics and astronomy bhallage
 ---
 I'm Arash, a physics and astronomy enthusiast fascinated by how the universe works. I enjoy working through difficult problems, especially the complex mathematics behind simple physical ideas.
