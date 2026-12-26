@@ -30,4 +30,5 @@ I earned a **Bronze Medal** at the 19th International Olympiad on Astronomy and 
 {% assign page\_background = site.static\_files | where\_exp: "file", "file.path contains '/assets/jpg/bg\_home.jpg'" | first %}
 {% if page\_background %}
   
+<style> body { background-image: linear-gradient(rgba(10, 12, 20, 0.65), rgba(10, 12, 20, 0.65)), url("{{ '/assets/jpg/bg_books.jpg' | relative_url }}"); background-size: cover; background-position: center; background-attachment: fixed; background-repeat: no-repeat; } </style>
 {% endif %}
