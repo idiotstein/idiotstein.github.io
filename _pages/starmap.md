@@ -2,7 +2,7 @@
 layout: page
 permalink: /starmap/
 title: Star map
-description: Interactive night sky planetarium.
+description: Look at the night sky simply sitting on your couch.
 nav: true
 nav_order: 6
 ---
@@ -16,13 +16,16 @@ nav_order: 6
   <div id="celestial-map" style="width:100%;height:80vh;min-height:680px;"></div>
 </div>
 
-<link rel="stylesheet" href="https://jsdelivr.net">
-<script src="https://jsdelivr.net"></script>
-<script src="https://jsdelivr.net"></script>
-<script src="https://jsdelivr.net"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/d3-celestial@0.7.35/celestial.css">
+<script src="https://cdn.jsdelivr.net/npm/d3-celestial@0.7.35/lib/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/d3-celestial@0.7.35/lib/d3.geo.projection.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/d3-celestial@0.7.35/celestial.min.js"></script>
 
 <script>
-document.addEventListener("DOMContentLoaded", function() {
+(function initMap() {
+  if (typeof Celestial === "undefined") {
+    return window.addEventListener("load", initMap);
+  }
   const craCoords = [279.6, -41.5, 0];
   Celestial.display({
     container: "celestial-map",
@@ -31,7 +34,7 @@ document.addEventListener("DOMContentLoaded", function() {
     center: craCoords,
     zoomlevel: 3.5,
     form: false,
-    datapath: "https://cdn.jsdelivr.net/npm/d3-celestial@0.7.35/data/",
+    datapath: "https://jsdelivr.net",
     stars: { names: true, proper: true, limit: 6.5, namelimit: 4.5 },
     dsos: { show: true, names: true, limit: 8 },
     constellations: { names: true, lines: true, bounds: true },
@@ -41,5 +44,5 @@ document.addEventListener("DOMContentLoaded", function() {
   document.getElementById("btn-stereo").onclick = () => Celestial.apply({ projection: "stereographic", center: craCoords });
   document.getElementById("btn-tan").onclick = () => Celestial.apply({ projection: "gnomonic", center: craCoords });
   document.getElementById("btn-cra").onclick = () => { Celestial.rotate({ center: craCoords }); Celestial.zoomBy(1); };
-});
+})();
 </script>
