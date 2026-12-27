@@ -21,9 +21,10 @@ announcements:
   limit: 3
 subtitle: physics and astronomy bhallage
 ---
+
 I'm Arash, a physics and astronomy enthusiast fascinated by how the universe works. I enjoy working through difficult problems, especially the complex mathematics behind simple physical ideas.
 
-I absolutely HATE biology and computer science. 
+I absolutely HATE biology and computer science.
 
 I earned a **Bronze Medal** at the 19th International Olympiad on Astronomy and Astrophysics (IOAA) 2026 in Hanoi, Vietnam, and I am an active member of the speedcubing community through the World Cube Association.
 
