@@ -12,26 +12,26 @@ cv:
 
   sections:
     Awards:
-      - title: Bronze Medal - XIX International Olympiad on Astronomy and Astrophysics 2026
+      - title: Bronze Medal 
         authors:
           - IOAA
         date: 2026-10-04
-        awarder: IOAA
+        awarder: XIX International Olympiad on Astronomy and Astrophysics 2026
         location: Hanoi, Vietnam
-        summary: Represented Bangladesh, qualified through BdOAA national camp.
+        summary: Represented Bangladesh in Vietnam, after being qualified through BdOAA national camp.
 
-      - title: Champion- 9th Bangladesh Olympiad on Astronomy and Astrophysics 2026
+      - title: Champion
         authors:
           - BDOAA
         date: 2026
-        awarder: BdOAA
+        awarder: 9th Bangladesh Olympiad on Astronomy and Astrophysics 2026
         summary: Champion in the Junior Category at BDOAA 2026.
 
-      - title: National Camper - Bangladesh Physics Olympiad 
+      - title: National Camper 
         authors:
           - BdPhO
         date: 2026
-        awarder: BdPhO
+        awarder: Bangladesh Physics Olympiad 
         location: Bangladesh
         summary: Selected as a national camper in 2024, 2025, and 2026.
 
