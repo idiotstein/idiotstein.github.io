@@ -101,6 +101,26 @@ body:has(.cv) {
   opacity: 0.75;
 }
 
+#search-toggle .nav-link {
+  font-size: 0;
+}
+
+#search-toggle .nav-link::before {
+  content: "Search";
+  font-size: 0.9rem;
+}
+
+#search-toggle .nav-link i {
+  margin-left: 0.35rem;
+  font-size: 0.9rem;
+}
+
+.post img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .photo-dump-item img {
     transition: none;

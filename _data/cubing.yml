@@ -1,0 +1,26 @@
+profile:
+  wca_id: ""
+  competitions: ""
+  main_event: ""
+
+collection:
+  - name: "Add a cube"
+    event: "e.g. 3x3x3"
+    setup: "Brand, model, magnets, setup"
+
+times:
+  - event: 3x3x3
+    home_single: ""
+    home_average: ""
+    wca_single: ""
+    wca_average: ""
+  - event: 2x2x2
+    home_single: ""
+    home_average: ""
+    wca_single: ""
+    wca_average: ""
+  - event: 4x4x4
+    home_single: ""
+    home_average: ""
+    wca_single: ""
+    wca_average: ""

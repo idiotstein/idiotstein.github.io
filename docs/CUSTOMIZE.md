@@ -34,6 +34,7 @@ Here we will give you some tips on how to customize the website. One important t
       - [Migrating from github-readme-stats](#migrating-from-github-readme-stats)
   - [Creating new pages](#creating-new-pages)
   - [Creating new blog posts](#creating-new-blog-posts)
+    - [Adding images and equations to a post](#adding-images-and-equations-to-a-post)
   - [Creating new projects](#creating-new-projects)
   - [Adding some news](#adding-some-news)
   - [Adding Collections](#adding-collections)
@@ -507,6 +508,26 @@ gem "al_folio_core", path: "../al-folio-core"
 To create a new blog post, you can add a new Markdown file in the [\_posts](../_posts/) directory, which is the [default location for posts in Jekyll](https://jekyllrb.com/docs/posts/). The [name of the file must follow](https://jekyllrb.com/docs/posts/#creating-posts) the format `YYYY-MM-DD-title.md`. The easiest way to do this is to copy an existing blog post and modify it. Note that some blog posts have optional fields in the [frontmatter](https://jekyllrb.com/docs/front-matter/) that are used to enable specific behaviors or functions.
 
 If you want to create blog posts that are not ready to be published, but you want to track it with git, you can create a [\_drafts](https://jekyllrb.com/docs/posts/#drafts) directory and store them there.
+
+### Adding images and equations to a post
+
+Upload an image to `assets/img/`, then reference it from the post body with Markdown. Replace the filename and alt text with your own:
+
+```markdown
+![A telescope pointed at the night sky](/assets/img/telescope.jpg)
+
+_Looking at the night sky._
+```
+
+MathJax is enabled site-wide, so inline and display LaTeX also work in blog posts, teaching materials, and pages:
+
+```markdown
+The energy equation is $E = mc^2$.
+
+$$
+\frac{d}{dx}x^n = nx^{n-1}
+$$
+```
 
 Note that `posts` is also a collection, but it is a default collection created automatically by Jekyll. To access the posts, you can use the `site.posts` variable in your templates.
 
