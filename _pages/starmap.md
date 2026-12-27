@@ -3,7 +3,7 @@ layout: page
 permalink: /starmap/
 title: Star map
 description: Interactive night sky planetarium.
-nav: false
+nav: true
 nav_order: 6
 ---
 
