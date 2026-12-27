@@ -43,4 +43,11 @@ schedule:
     materials:
       - name: Class 6
         url: /assets/pdf/sc_class_6.pdf
+
+   - week: 7
+    date: Dec 26
+    topic: DC Circuits
+    materials:
+      - name: Class 8
+        url: /assets/pdf/sc_class_8.pdf
 ---
