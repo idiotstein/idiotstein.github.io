@@ -29,7 +29,15 @@ I love listening to music, all genre and artists but I have a soft spot for Adel
 
 I won a **Bronze Medal** at the 19th International Olympiad on Astronomy and Astrophysics (IOAA) 2026 in Hanoi, Vietnam, and I am an active member of the speedcubing community through the World Cube Association.
 
-{% assign page\_background = site.static\_files | where\_exp: "file", "file.path contains '/assets/jpg/bg\_home.jpg'" | first %}
-{% if page\_background %}
-  
+{% assign page_background = site.static_files | where_exp: "file", "file.path contains '/assets/jpg/bg_home.jpg'" | first %}
+{% if page_background %}
+<style>
+  body {
+    background-image: url("{{ page_background.path | relative_url }}");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+  }
+</style>
 {% endif %}
