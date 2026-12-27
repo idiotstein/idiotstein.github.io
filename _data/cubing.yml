@@ -1,11 +1,11 @@
 profile:
-  wca_id: ""
-  competitions: ""
-  main_event: ""
+  wca_id: "2022UDOY01"
+  competitions: "4"
+  main_event: "6x6, 7x7"
 
 collection:
-  - name: "Add a cube"
-    event: "e.g. 3x3x3"
+  - name: "MoYu AoFu WR M"
+    event: "7x7x7"
     setup: "Brand, model, magnets, setup"
 
 times:
