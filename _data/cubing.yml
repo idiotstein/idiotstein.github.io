@@ -4,8 +4,12 @@ profile:
   main_event: "6x6, 7x7"
 
 collection:
+
   - name: "MoYu AoFu WR M"
     event: "7x7x7"
+    setup: "Brand, model, magnets, setup"
+  - name: "MoYu AoShi WR M"
+    event: "6x6x6"
     setup: "Brand, model, magnets, setup"
 
 times:
@@ -14,13 +18,13 @@ times:
     home_average: ""
     wca_single: ""
     wca_average: ""
-  - event: 2x2x2
+  - event: 6x6x6
     home_single: ""
     home_average: ""
-    wca_single: ""
-    wca_average: ""
-  - event: 4x4x4
-    home_single: ""
-    home_average: ""
-    wca_single: ""
-    wca_average: ""
+    wca_single: "2:08.64"
+    wca_average: "2:11.71"
+  - event: 7x7x7
+    home_single: "2:50.67"
+    home_average: "2:59.86"
+    wca_single: "3:08.89"
+    wca_average: "3:20.29"
