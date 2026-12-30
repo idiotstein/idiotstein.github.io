@@ -1,7 +1,7 @@
 ---
 layout: course
 title: MLIS Science Club classes for BdPhO 2027
-description: A short course to prepare Maple Leaf students for 17th Bangladesh Physics Olympiad 2027, led by me as the mentor.
+description: A short course to prepare Maple Leaf students for 17th Bangladesh Physics Olympiad 2027, led by me as the mentor. The recorded lectures can be found here : https://youtube.com/playlist?list=PLHIkHa0b1_NU&si=1DzJfTz-B8HyR7wm
 instructor: Arash Zuhayr
 year: 2026
 term: Winter
@@ -71,7 +71,7 @@ schedule:
         url: /assets/pdf/sc_class_9.pdf
 ---
 
-{% assign page_background = site.static_files | where_exp: "file", "file.path contains '/assets/jpg/bg_sccourse.jpg'" | first %} {% if page_background %}
+{% assign page_background = site.static_files | where_exp: "file", "file.path contains '/assets/jpg/sccourse.jpg'" | first %} {% if page_background %}
 
-<style> body { background-image: linear-gradient(rgba(10, 12, 20, 0.65), rgba(10, 12, 20, 0.65)), url("{{ '/assets/jpg/bg_sccourse.jpg' | relative_url }}"); background-size: cover; background-position: center; background-attachment: fixed; background-repeat: no-repeat; } </style>
+<style> body { background-image: linear-gradient(rgba(10, 12, 20, 0.65), rgba(10, 12, 20, 0.65)), url("{{ '/assets/jpg/sccourse.jpg' | relative_url }}"); background-size: cover; background-position: center; background-attachment: fixed; background-repeat: no-repeat; } </style>
 {% endif %}
