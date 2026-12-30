@@ -1,3 +1,9 @@
+---
+layout: course
+title: MLIS Science Club classes for BdPhO 2027
+description: A short course to prepare students for 17th Bangladesh Physics Olympiad 2027, led by me as the mentor.
+instructor: Arash Zuhayr
+year: 2026
 term: Winter
 course_id: MLISSCxBDPHO
 schedule:
@@ -29,28 +35,28 @@ schedule:
       - name: Class 4
         url: /assets/pdf/sc_class_4.pdf
 
-  - week: 4
-    date: Dec 9
+  - week: 5
+    date: Dec 12
     topic: Thermodynamics
     materials:
       - name: Class 5
         url: /assets/pdf/sc_class_5.pdf
 
-  - week: 4
-    date: Dec 12
-    topic: Gravitation
+  - week: 6
+    date: Dec 21
+    topic: Electrostatics
     materials:
       - name: Class 6
         url: /assets/pdf/sc_class_6.pdf
 
-  - week: 5
+  - week: 6
     date: Dec 21
     topic: Electrostatics
     materials:
       - name: Class 7
         url: /assets/pdf/sc_class_7.pdf
 
-  - week: 6
+  - week: 7
     date: Dec 26
     topic: DC Circuits
     materials:
