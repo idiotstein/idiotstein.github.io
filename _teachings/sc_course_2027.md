@@ -70,3 +70,8 @@ schedule:
       - name: Class 9
         url: /assets/pdf/sc_class_9.pdf
 ---
+
+{% assign page_background = site.static_files | where_exp: "file", "file.path contains '/assets/jpg/bg_sccourse.jpg'" | first %} {% if page_background %}
+
+<style> body { background-image: linear-gradient(rgba(10, 12, 20, 0.65), rgba(10, 12, 20, 0.65)), url("{{ '/assets/jpg/bg_sccourse.jpg' | relative_url }}"); background-size: cover; background-position: center; background-attachment: fixed; background-repeat: no-repeat; } </style>
+{% endif %}
