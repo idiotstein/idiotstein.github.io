@@ -1,7 +1,7 @@
 ---
 layout: course
 title: MLIS Science Club classes for BdPhO 2027
-description: A short course to prepare students for 17th Bangladesh Physics Olympiad 2027, led by me as the mentor.
+description: A short course to prepare Maple Leaf students for 17th Bangladesh Physics Olympiad 2027, led by me as the mentor.
 instructor: Arash Zuhayr
 year: 2026
 term: Winter
@@ -43,8 +43,8 @@ schedule:
         url: /assets/pdf/sc_class_5.pdf
 
   - week: 6
-    date: Dec 21
-    topic: Electrostatics
+    date: Dec 19
+    topic: Gravity
     materials:
       - name: Class 6
         url: /assets/pdf/sc_class_6.pdf
